@@ -1,0 +1,66 @@
+{
+  "site": {
+    "selected_cell": {"id": "I1", "name": "Aliağa–Çandarlı", "latitude": 38.88, "longitude": 26.88, "unit": "°", "coordinate_system": "WGS84", "status": "confirmed", "source": "FENG497_Aliaga_Site_Selection_Revised.pdf"},
+    "cell_depth": {"mean": 57.3, "min": 32.1, "max": 72.6, "unit": "m", "status": "modelled", "source": "FENG497_Aliaga_Site_Selection_Revised.pdf", "dataset": "EMODnet Bathymetry"},
+    "aliswr_station_depth": {"value": 76, "unit": "m", "status": "reported_station_value", "source": "Türbin_seçimi_excel(AYBARS).xlsx", "note": "ALISWR istasyonuna ait. Türbin konumundaki derinlik ayrı bir girdidir."}
+  },
+  "wind": {
+    "mast": {"height": 41, "height_unit": "m", "mean_speed": 8.066, "speed_unit": "m/s", "status": "measured", "source": "Türbin_seçimi_excel(AYBARS).xlsx", "reference": "Temiz vd. (2026), Küçük Ada"},
+    "mast_weibull": {"k": 2.06, "k_unit": "dimensionless", "c": 9.10, "c_unit": "m/s", "status": "fitted_to_measurements", "source": "Türbin_seçimi_excel(AYBARS).xlsx"},
+    "hub_height_estimate": {"height": 150, "height_unit": "m", "mean_speed": 8.60, "speed_unit": "m/s", "weibull_k": 2.06, "weibull_k_unit": "dimensionless", "weibull_c": 9.70, "weibull_c_unit": "m/s", "shear_exponent": 0.049, "shear_exponent_unit": "dimensionless", "status": "preliminary_estimate", "source": "Team_Data_Summary_EN(ECE_COLAK).pdf", "note": "41 m ölçümünden güç yasasıyla ekstrapolasyon."},
+    "atlas_mean_speed": {"value": 8.79, "unit": "m/s", "height": 150, "height_unit": "m", "status": "modelled", "source": "FENG497_Aliaga_Site_Selection_Revised.pdf", "dataset": "Global Wind Atlas 4"},
+    "air_density": {"value": 1.225, "unit": "kg/m³", "status": "standard_assumption", "source": "Team_Data_Summary_EN(ECE_COLAK).pdf"}
+  },
+  "turbine": {
+    "reference": {"model": "IEA Wind 15 MW Offshore Reference Turbine", "rated_power": 15, "power_unit": "MW", "rotor_diameter": 240, "hub_height": 150, "length_unit": "m", "status": "published_reference", "source": "Türbin seçimi ve FMEA(pdf)(AYBARS).pdf", "reference": "Gaertner vd. (2020), NREL/TP-5000-75698"},
+    "blade": {"length": 117, "length_unit": "m", "mass_per_blade": 65.25, "mass_unit": "t", "status": "published_reference", "source": "Türbin seçimi ve FMEA(pdf)(AYBARS).pdf"},
+    "rotor_nacelle_mass": {"value": 1016.638, "unit": "t", "status": "team_calculated_reference", "source": "Türbin seçimi ve FMEA(pdf)(AYBARS).pdf", "note": "PDF'deki değer. Excel'deki ilgili formül bağlantısında tutarsızlık var."},
+    "power_curve": {
+      "wind_speeds": [3, 4, 5, 6, 7, 8, 9, 10],
+      "powers": [43, 566, 1395, 2609, 4245, 6339, 9026, 12395],
+      "rated_range": [11, 25],
+      "rated_range_power": 15000,
+      "zero_power_range": [0, 2],
+      "zero_power_above": 25,
+      "zero_power": 0,
+      "wind_speed_unit": "m/s",
+      "power_unit": "kW",
+      "status": "preliminary_interpolated",
+      "source": "Team_Data_Summary_EN(ECE_COLAK).pdf",
+      "reference": "IEA-15-240-RWT, Rotor Performance",
+      "version": null,
+      "note": "Ece'nin özetinde 1 m/s adımlı tablo olarak verilmiş. Kaynak tablo sürümü teyit bekliyor."
+    }
+  },
+  "energy_production": {
+    "scenario_inputs": {"scenario": "preliminary_20_turbines", "turbine_count": 20, "turbine_count_unit": "turbines", "total_losses": 15.5, "loss_unit": "%", "status": "provisional", "source": "Team_Data_Summary_EN(ECE_COLAK).pdf", "note": "Türbin sayısı ekip onayı bekliyor. Kayıp varsayımı NREL Cost of Wind Energy Review 2024'e dayanıyor."},
+    "team_preliminary_results": {"scenario": "preliminary_20_turbines", "installed_capacity": 300, "capacity_unit": "MW", "gross_aep_per_turbine": 66.8, "net_aep_per_turbine": 56.4, "gross_farm_aep": 1336, "net_farm_aep": 1128, "aep_unit": "GWh/year", "gross_capacity_factor": 50.8, "net_capacity_factor": 42.9, "capacity_factor_unit": "%", "status": "team_preliminary_calculation", "source": "Team_Data_Summary_EN(ECE_COLAK).pdf", "source_date": "2026-11-29"},
+    "approved_turbine_count": {"value": null, "unit": "turbines", "status": "missing", "expected_from": "Proje ekibi", "source": null},
+    "final_farm_gross_aep": {"value": null, "unit": "GWh/year", "status": "missing", "expected_from": "Ece", "source": null},
+    "final_gross_capacity_factor": {"value": null, "unit": "%", "status": "missing", "expected_from": "Ece", "source": null},
+    "final_net_capacity_factor": {"value": null, "unit": "%", "status": "missing", "expected_from": "Ece", "source": null},
+    "final_total_loss_rate": {"value": null, "unit": "%", "status": "missing", "expected_from": "Ece", "source": null},
+    "final_farm_net_aep": {"value": null, "unit": "GWh/year", "status": "missing", "expected_from": "Ece", "source": null}
+  },
+  "foundation": {
+    "working_concept": {"value": "jacket", "status": "provisional", "source": "FENG497_Aliaga_Site_Selection_Revised.pdf", "note": "Hücre ortalamasına dayalı. Türbin konumu ve derinliği teyit bekliyor."},
+    "turbine_depth": {"value": null, "unit": "m", "status": "missing", "expected_from": "Kıvanç", "source": null},
+    "rated_rotor_thrust": {"value": null, "unit": "MN", "status": "missing", "expected_from": "Bora Aybars", "source": null},
+    "section_modulus": {"value": null, "unit": "m³", "status": "missing", "expected_from": "Kıvanç", "source": null},
+    "team_results": {"foundation_type": null, "seabed_moment": null, "moment_unit": "MN·m", "bending_stress": null, "stress_unit": "MPa", "status": "missing", "expected_from": "Kıvanç", "source": null}
+  },
+  "logistics": {
+    "port_options": {"preferred_port": "İDÇ", "alternative_port": "Nemport", "status": "provisional", "source": "FENG497_Aliaga_Site_Selection_Revised.pdf"},
+    "indicative_sea_route": {"value": 13.3, "unit": "km", "status": "team_calculated_estimate", "source": "FENG497_Aliaga_Site_Selection_Revised.pdf", "note": "Nemrut/İDÇ ortak referansından Aliağa hücresine tek yön tarama rotası."},
+    "port_check": {"berth_depth": null, "depth_unit": "m", "storage_area": null, "area_unit": "m²", "status": "missing", "expected_from": "Onur", "source": null}
+  },
+  "cost": {
+    "cost_inputs": {"turbine_cost": null, "foundation_cost": null, "installation_cost": null, "cable_cost": null, "capital_cost_unit": "EUR", "annual_operating_cost": null, "operating_cost_unit": "EUR/year", "price_year": null, "discount_rate": null, "discount_rate_unit": "%", "project_lifetime": null, "lifetime_unit": "year", "status": "missing", "expected_from": "Onur", "source": null},
+    "team_lcoe": {"value": null, "unit": "EUR/MWh", "status": "missing", "expected_from": "Onur", "source": null}
+  },
+  "energy_storage": {
+    "production_profile": {"values": null, "unit": "MW", "status": "missing", "expected_from": "Ece", "source": null, "note": "Saatlik üretim profili veya belgelenmiş düşük üretim senaryosu bekleniyor."},
+    "battery_inputs": {"delivery_target": null, "target_unit": "MW", "time_step": null, "time_step_unit": "h", "efficiency": null, "initial_state_of_charge": null, "min_state_of_charge": null, "max_state_of_charge": null, "percentage_unit": "%", "status": "missing", "expected_from": "Mehmet Burak", "source": null},
+    "team_battery_results": {"discharge_power": null, "power_unit": "MW", "usable_energy": null, "energy_unit": "MWh", "status": "missing", "expected_from": "Mehmet Burak", "source": null}
+  }
+}
