@@ -26,3 +26,4 @@ Saha ve referans türbin seçildi. Python aracının ilk sürümü çalışıyor
 - [Proje durumu](docs/PROJECT_STATUS.md)
 - [Veri takibi](docs/DATA_TRACKING.md)
 - [Proje kararları](docs/DECISIONS.md)
+- [Pano bağlantı kılavuzu](docs/DASHBOARD_GUIDE.md)
